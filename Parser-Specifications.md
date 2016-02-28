@@ -3,6 +3,7 @@
 * ```{task name} by {date}``` will add a task with deadline on the date specified, at 23.59
 * ```{task name} by {time}``` will add a task with deadline on today, at the time specified
 * ```{task name} by {date} {time}``` or ```{task name} by {time} {date}``` will add a task with deadline on the date and time specified
+
 Note that all words are case insensitive, e.g. you can type ```BY``` or ```bY``` instead of ```by```
 
 #### {task name}
