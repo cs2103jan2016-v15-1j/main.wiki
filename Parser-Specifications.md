@@ -21,4 +21,4 @@ can be either one of the following:
 #### {time}
 can be of the forms:
 * ```{hour}``` (24 hour format). Minute will be interpreted as zero
-* ```{hour}.{minute}``` or ```{hour}:{minute}``` e.g. 10.20, 23:35
+* ```{hour}.{minute}``` or ```{hour}:{minute}``` (24 hour format) e.g. 10.20, 23:35
