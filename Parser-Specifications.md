@@ -27,7 +27,7 @@ can be either one of the following:
 
 Notes:
 * {month} can also be the full English word or the first 3 letters of the month e.g. ```Dec```, ```april```
-* Ambiguous date and time expression like ```10 Jan 11``` will be treated as a date, i.e. 10th january of the year 11. To sepcify 11 o'clock of 10 January, or 10 o'clock of 11 January, use more explicit time expression e.g. ```10 a.m. Jan 11``` or ```10 Jan 11.00```
+* Ambiguous date and time expression like ```10 Jan 11``` will be treated as a date, i.e. 10th january of the year 11. To specify 11 o'clock of 10 January, or 10 o'clock of 11 January, use more explicit time expression e.g. ```10 a.m. Jan 11``` or ```10 Jan 11.00```
 
 #### {time}
 can be of the forms:
