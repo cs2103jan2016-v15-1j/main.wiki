@@ -1,8 +1,8 @@
 #### Understandable syntax
-* ```{task name}``` will add a floating task
-* ```{task name} by {date}``` will add a task with deadline on the date specified, at 23.59
-* ```{task name} by {time}``` will add a task with deadline on today, at the time specified
-* ```{task name} by {date} {time}``` or ```{task name} by {time} {date}``` will add a task with deadline on the date and time specified
+* ```{name}``` will add a floating task
+* ```{name} by {date}``` will add a task with deadline on the date specified, at 23.59
+* ```{name} by {time}``` will add a task with deadline on today, at the time specified
+* ```{name} by {date} {time}``` or ```{task name} by {time} {date}``` will add a task with deadline on the date and time specified
 * ```{name} (on) {date} from {time} to {time}``` will create a new event on the same date, with the specified timing. Note that the word ```on``` is optional, hence it's put inside a bracket.
 * ```{name} from {date} {time} to {date} {time}``` will create a new event on potentially different date. Note that instead of writing ```{date}``` before ```{time}```, the other order is also allowed.
 * ```delete {num}``` - ```{num}``` is the number of the task as displayed to the user
@@ -10,7 +10,7 @@
 
 Note that all words are case insensitive, e.g. you can type ```BY``` or ```bY``` instead of ```by```
 
-#### {task name}
+#### {name}
 is a string of alphanumerical words separated by spaces. Support for other characters will come later.
 
 #### {date}
