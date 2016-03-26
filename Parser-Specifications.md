@@ -9,6 +9,7 @@
 * ```mark {num} (as done)``` - ```{num}``` is the number of the task as displayed to the user
 * `search {filter} {filter} ...`:  can use as many filters as the user wanted
 * `clear`: clear the search results
+* `help`: show help
 * `undo`: undo the previous command
 * `redo`: redo the undoed command
 * `rename {num} to {name}`
