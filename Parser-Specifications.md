@@ -6,7 +6,7 @@
 * ```{name} (on) {date} from {time} to {time}``` will create a new event on the same date, with the specified timing. Note that the word ```on``` is optional, hence it's put inside a bracket.
 * ```{name} from {date} {time} to {date} {time}``` will create a new event on potentially different date. Note that instead of writing ```{date}``` before ```{time}```, the other order is also allowed.
 * ```delete {num}``` - ```{num}``` is the number of the task as displayed to the user
-* ```mark {num} as done``` - ```{num}``` is the number of the task as displayed to the user
+* ```mark {num} (as done)``` - ```{num}``` is the number of the task as displayed to the user
 
 Note that all words are case insensitive, e.g. you can type ```BY``` or ```bY``` instead of ```by```
 
@@ -27,6 +27,7 @@ can be either one of the following:
 
 Notes:
 * {month} can also be the full English word or the first 3 letters of the month e.g. ```Dec```, ```april```
+* {day} can have ordinal ending e.g. `1st`, `4th`
 * Ambiguous date and time expression like ```10 Jan 11``` will be treated as a date, i.e. 10th january of the year 11. To specify 11 o'clock of 10 January, or 10 o'clock of 11 January, use more explicit time expression e.g. ```10 a.m. Jan 11``` or ```10 Jan 11.00```
 
 #### {time}
