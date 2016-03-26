@@ -7,11 +7,22 @@
 * ```{name} from {date} {time} to {date} {time}``` will create a new event on potentially different date. Note that instead of writing ```{date}``` before ```{time}```, the other order is also allowed.
 * ```delete {num}``` - ```{num}``` is the number of the task as displayed to the user
 * ```mark {num} (as done)``` - ```{num}``` is the number of the task as displayed to the user
+* `search {filter} {filter} ...`:  can use as many filters as the user wanted
+* `clear`: clear the search results
+* `undo`: undo the previous command
+* `redo`: redo the undoed command
+* `rename {num} to {name}`
+* `reschedule {num} to {date}`
+* `reschedule {num} to {time}`
+* `reschedule {num} to {date} {time}`
+* `extend {num} to {date}`
+* `extend {num} to {time}`
+* `extend {num} to {date} {time}`
 
 Note that all words are case insensitive, e.g. you can type ```BY``` or ```bY``` instead of ```by```
 
 #### {name}
-is a string of alphanumerical words separated by spaces. Support for other characters will come later.
+is a string of characters
 
 #### {date}
 can be either one of the following:
@@ -36,3 +47,15 @@ can be of the forms:
 * ```{hour}.{minute}``` or ```{hour}:{minute}``` (24 hour format) e.g. ```10.20```, ```23:35```
 * ```{hour} am/p.m.``` e.g. ``` 11 a.m.```, ```12pm```
 * ```{hour}.{minute} am/p.m.``` or ```{hour}:{minute} am/p.m.``` e.g. ```10.30 pm```
+
+#### {filter}
+* `task(s)`: search for tasks only (not implemented)
+* `event(s)`: search for events only (not implemented)
+* `before {date}`: note that for event this will include events starting before the specified date but ending after it
+* `after {date}`: note that for event this will include events starting before the specified date but ending after it
+* `on {date}`: note that for event this will include events starting before the specified date and ending after it
+* `before {time}`
+* `after {time}`
+* `before {datetime}`
+* `after {datetime}`
+* `(contain(s)) {words}`: search for certain keywords
