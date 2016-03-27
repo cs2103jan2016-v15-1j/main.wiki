@@ -5,6 +5,7 @@
 * `{name} by {date} {time}` or `{task name} by {time} {date}` will add a task with deadline on the date and time specified
 * `{name} (on) {date} from {time} to {time}` will create a new event on the same date, with the specified timing. Note that the word `on` is optional, hence it's put inside a bracket.
 * `{name} from {date} {time} to {date} {time}` will create a new event on potentially different date. Note that instead of writing `{date}` before `{time}`, the other order is also allowed.
+* `{name} at {time} {date}` will create a new event on the specified date, at the specified timing with a default duration of 1 hour
 * `delete {num}` - `{num}` is the number of the task as displayed to the user
 * `mark {num} (as done)` - `{num}` is the number of the task as displayed to the user
 * `unmark {num}` - `{num}` is the number of the task as displayed to the user
