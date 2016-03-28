@@ -10,7 +10,7 @@
 * `mark {num} (as done)` - `{num}` is the number of the task as displayed to the user
 * `unmark {num}` - `{num}` is the number of the task as displayed to the user
 * `search {filter}, {filter} ...`:  can use as many filters as the user wanted
-* `clear`: clear the search results
+* `hide search`: hide the search results
 * `help`: show help
 * `undo`: undo the previous command
 * `redo`: redo the undoed command
@@ -54,6 +54,7 @@ can be of the forms:
 #### {filter}
 * `task(s)`: search for tasks only (not implemented)
 * `event(s)`: search for events only (not implemented)
+* `overdue`: search for uncompleted deadline tasks that have passed (not implemented)
 * `before {date}`
 * `after {date}`
 * `on {date}`
