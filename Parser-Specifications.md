@@ -54,7 +54,7 @@ can be of the forms:
 #### {filter}
 * `task(s)`: search for tasks only (not implemented)
 * `event(s)`: search for events only (not implemented)
-* `overdue`: search for uncompleted deadline tasks that have passed (not implemented)
+* `overdue`: search for uncompleted deadline tasks that have passed
 * `before {date}`
 * `after {date}`
 * `on {date}`
