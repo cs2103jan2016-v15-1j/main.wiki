@@ -73,3 +73,7 @@ can be of the forms:
 * `{hour} am/p.m.` e.g. ` 11 a.m.`, `12pm`
 * `{hour}.{minute} am/p.m.` or `{hour}:{minute} am/p.m.` e.g. `10.30 pm`
 
+#### Alias-related commands
+* `alias add {aliasable keyword} {word}` will make {word} an alias for the {aliasable keyword}
+* `alias delete {word}` will delete {word} from the alias table
+* `alias list` or `alias show` will display the alias table which contains all aliases and what keywords they are aliases of
